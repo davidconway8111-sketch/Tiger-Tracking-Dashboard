@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF‑8">
+    <meta name="viewport" content="width=device‑width, initial‑scale=1.0">
+    <title>Tiger Tracking Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>Tiger Tracking Dashboard</h1>
+        <p>Inspired by <a href="https://tigertracking.in/" target="_blank">TigerTracking.in</a></p>
+    </header>
+
+    <main class="tracking-app">
+        <section class="search-section">
+            <input type="text" id="trackingInput" placeholder="Enter tracking number..." />
+            <button id="searchBtn">Track Parcel</button>
+        </section>
+
+        <section id="resultsSection" class="hidden">
+            <div class="courier-card" id="courierCard">
+                <h2 id="courierName">Courier: —</h2>
+                <p id="trackingStatus">Status: —</p>
+            </div>
+
+            <ul class="timeline" id="timelineList"></ul>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
